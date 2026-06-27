@@ -1,0 +1,6 @@
+{
+  "name": "Clinical Doctor & Patient Portal",
+  "description": "A comprehensive clinical web platform featuring a Doctor Portal with AI-assisted consultations, queue management, and electronic medical records, alongside a responsive Patient Portal for profile registration, appointment booking, secure messaging, and health trackers.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
